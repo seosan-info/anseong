@@ -1,0 +1,6 @@
+{
+  "routes": [],
+  "updated": "2026-12-12",
+  "source": "국토교통부 TAGO 버스운행정보(도시코드 31220)",
+  "note": "경유 정류소 목록(getRouteAcctoThrghSttnList)은 TAGO 일일 호출 한도 때문에 이번 회차에 수집하지 않았습니다. 노선도 모달은 다음 회차에 채웁니다."
+}
