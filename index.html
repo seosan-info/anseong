@@ -1638,6 +1638,13 @@ footer .fupd{margin:0 0 7px;font-size:11.3px;line-height:1.5;color:var(--muted2)
 </footer>
 
 <!-- ── 위치 허용 안내 팝업 (기기별 스샷 가이드) ───────────────────── -->
+<div id="geoholder" hidden aria-hidden="true" style="position:absolute;left:-9999px;top:0;width:1px;height:1px;overflow:hidden">
+  <button class="geobtn" id="geobtn" type="button" aria-pressed="false">
+    <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.9" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M12 21.2s6.9-6 6.9-10.9a6.9 6.9 0 1 0-13.8 0C5.1 15.2 12 21.2 12 21.2Z"/><circle cx="12" cy="10" r="2.6"/></svg>
+    <span class="gtx">가까운순</span>
+  </button>
+  <span class="geomsg" id="geomsg" role="status" aria-live="polite"></span>
+</div>
 <div class="locmodal" id="locmodal" role="dialog" aria-modal="true" aria-labelledby="locmodalT" aria-describedby="locmodalD" hidden>
   <div class="locmodal-back" data-locclose="1"></div>
   <div class="locmodal-card">
