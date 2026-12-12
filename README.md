@@ -13,7 +13,7 @@
 |---|---|---|
 | 🏥 병의원·약국 | 327곳 (약국 96 · 치과 62 · 한의원·한방 39 · 보건기관 25 …) | 카카오맵 안성시 전수(15개 읍·면·동 교차) + 건강보험심사평가원·E-Gen 진료시간 교차(카카오 panel3) |
 | 🛒 마트·편의 | 498곳 (편의점 347 · 동네마트 100 · 대형마트·슈퍼 34 · 전통시장 6 · 생활·편의 11) | 카카오맵 |
-| 💪 운동·체육 | 175곳 (헬스 63 · 태권도·무예 60 · 요가·필라테스 27 · 공공체육·수영 25) | 카카오맵 |
+| 💪 운동·체육 | 291곳 (골프 116 · 헬스 63 · 태권도·무예 60 · 요가·필라테스 27 · 공공체육·수영 25) | 카카오맵 |
 | 🛝 놀이터·키즈 | 66곳 (근린공원·놀이터 57 · 키즈카페 9) | 카카오맵 |
 | 🚗 나들이 | 722곳 (1시간 271 · 1~2시간 426 · 2~3시간 25) | 카카오맵 여행 카테고리 + OSRM 실제 도로 소요시간(안성시청 출발, ×1.03 보정) |
 | 🎉 축제·공연 | 7건 (축제·행사 3 · 공연 3 · 전시 1) | 안성맞춤아트홀 공식 전체일정 + 안성시 문화도시 사업·농협안성팜랜드 공식 발표 (2026-12-12 ~ 2027-03-01 창) |
@@ -27,7 +27,7 @@
 - `index.template.html` — 템플릿(`const DATA = __DATA__;` 자리 표시자)
 - `data-clinic.js` — 병의원·약국 분리 데이터(`window.ANSEONG_CLINIC`, 327곳)
 - `routes.json` — 노선·정류장(노선도 모달, 105개 노선)
-- `guide/` — 주제별·동·읍·면 정적 SEO 페이지 42개(동·읍·면 32곳), `sitemap.xml`, `robots.txt`
+- `guide/` — 주제별·동·읍·면 정적 SEO 페이지 44개(동·읍·면 34곳), `sitemap.xml`(45 URL), `robots.txt`
 - `banner.jpg` · `og.jpg` — 고삼호수·안성맞춤랜드·안성팜랜드 목장 수채화풍 일러스트(생성 이미지)
 - `sw.js` · `manifest.json` · 아이콘 — 홈 화면 추가용
 - `tools/gen_guide.py` — `index.html`의 `DATA`를 읽어 `guide/`와 `sitemap.xml`을 다시 만든다
@@ -39,7 +39,7 @@ python3 build/clinic_harvest.py 0 261      # 병의원·약국 수집(안성 9�
 python3 build/panel_fetch.py 0 400         # 진료시간 패널(심평원·E-Gen)
 python3 build/clinic_build.py              # → anseong/data-clinic.js
 python3 build/cat_harvest.py mart big,small,market,cvs,life ''
-python3 build/cat_harvest.py fit public,gym,yoga,golf,martial ''
+python3 build/cat_harvest.py fit public,gym,yoga,golf,martial ''   # + '안성 스크린골프·골프연습장' 보강 질의
 python3 build/cat_harvest.py park play,kids ''
 python3 build/tour_harvest.py 0 90         # 나들이 후보(3시간 권역 82곳)
 python3 build/kids_build.py                # OSRM 3시간 이내 선별
