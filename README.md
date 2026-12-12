@@ -16,7 +16,7 @@
 | 💪 운동·체육 | 291곳 (골프 116 · 헬스 63 · 태권도·무예 60 · 요가·필라테스 27 · 공공체육·수영 25) | 카카오맵 |
 | 🛝 놀이터·키즈 | 66곳 (근린공원·놀이터 57 · 키즈카페 9) | 카카오맵 |
 | 🚗 나들이 | 722곳 (1시간 271 · 1~2시간 426 · 2~3시간 25) | 카카오맵 여행 카테고리 + OSRM 실제 도로 소요시간(안성시청 출발, ×1.03 보정) |
-| 🎉 축제·공연 | 7건 (축제·행사 3 · 공연 3 · 전시 1) | 안성맞춤아트홀 공식 전체일정 + 안성시 문화도시 사업·농협안성팜랜드 공식 발표 (2026-12-12 ~ 2027-03-01 창) |
+| 🎉 축제·공연 | 11건 (축제·행사 3 · 공연 6 · 전시 2) | 안성맞춤아트홀 공식 전체일정 + 안성시 문화도시 사업·농협안성팜랜드 공식 발표 + 안성시 도서관·안성맞춤박물관 공지 + KOPIS 공연예술통합전산망 (2026-12-12 ~ 2027-03-01 창) |
 | 🎁 내주변할인 | 61개 브랜드 · 308개 지점 | 브랜드 공식 2026년 12월 이벤트 + 카카오맵 안성 매장 실측 |
 | 🚌 버스노선표 | 105개 노선 · 5,113개 정류장 | 국토교통부 TAGO(안성시 `31220`) 노선 목록 + 경기버스정보 공개자료(노선별 정류장 순서·좌표) |
 | 🔥 실시간핫딜 | 12카드 | `hotdeal/deals.json` 실시간 연동, 인피드 `litt.ly/coupanghalin` 유지 |
@@ -31,6 +31,7 @@
 - `banner.jpg` · `og.jpg` — 고삼호수·안성맞춤랜드·안성팜랜드 목장 수채화풍 일러스트(생성 이미지)
 - `sw.js` · `manifest.json` · 아이콘 — 홈 화면 추가용
 - `tools/gen_guide.py` — `index.html`의 `DATA`를 읽어 `guide/`와 `sitemap.xml`을 다시 만든다
+- `tools/add_name_index.py` — `gen_guide.py` 다음에 돌려 `guide/index.html`에 「대표 이름 전체 색인」(1,891개)을 붙인다
 
 ## 빌드 (로컬 작업 폴더 `/workspace/as`)
 
@@ -50,6 +51,7 @@ python3 build/deals_harvest.py 0 66        # 할인 브랜드 매장
 python3 build/routes_gbis.py               # → anseong/routes.json
 python3 build/data_build.py                # → anseong/index.html
 cd anseong && python3 tools/gen_guide.py   # → guide/ · sitemap.xml
+cd anseong && python3 tools/add_name_index.py   # → guide/index.html 이름 색인(gen_guide 뒤에 실행)
 ```
 
 ## 원칙
