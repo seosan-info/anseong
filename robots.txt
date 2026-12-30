@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://seosan-info.github.io/anseong/sitemap.xml
+Sitemap: https://today-local.com/anseong/sitemap.xml
